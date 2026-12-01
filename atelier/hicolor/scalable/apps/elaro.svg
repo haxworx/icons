@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Elaro chat bubble</title>
+  <defs>
+    <linearGradient id="case" x2=".72" y2="1">
+      <stop stop-color="#876d5c"/>
+      <stop offset=".46" stop-color="#605047"/>
+      <stop offset="1" stop-color="#473b37"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".34" y2="1">
+      <stop stop-color="#f6e5cb"/>
+      <stop offset=".32" stop-color="#d0a887"/>
+      <stop offset=".72" stop-color="#a88063"/>
+      <stop offset="1" stop-color="#816554"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".34" cy=".18" r=".92">
+      <stop stop-color="#857867"/>
+      <stop offset=".58" stop-color="#665e56"/>
+      <stop offset="1" stop-color="#49413e"/>
+    </radialGradient>
+    <linearGradient id="dots" x2="0" y2="1">
+      <stop stop-color="#ede5d0"/>
+      <stop offset="1" stop-color="#ad977d"/>
+    </linearGradient>
+    <path id="bubble" d="M64 45h128c24 0 42 18 42 42v63c0 24-18 42-42 42h-73l-52 34v-34h-3c-24 0-42-18-42-42V87c0-24 18-42 42-42Z"/>
+  </defs>
+
+  <ellipse cx="128" cy="231" rx="99" ry="10" fill="#3d3330" opacity=".42"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bubble" y="5" fill="#453935" stroke="#453935" stroke-width="6" stroke-linejoin="round"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bubble" fill="url(#case)" stroke="#453934" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M65 53h126a35 35 0 0 1 35 35v61a35 35 0 0 1-35 35h-74l-42 27v-27H65a35 35 0 0 1-35-35V88a35 35 0 0 1 35-35Z"
+        fill="url(#brass)" stroke="#896b57" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M34 86a32 32 0 0 1 32-30h124a32 32 0 0 1 32 28"
+        fill="none" stroke="#f6e5cb" stroke-width="2" opacity=".72"/>
+  <path d="M66 62h124a27 27 0 0 1 27 27v59a27 27 0 0 1-27 27h-75l-32 21v-21H66a27 27 0 0 1-27-27V89a27 27 0 0 1 27-27Z"
+        fill="url(#glass)" stroke="#534741" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M49 96v-5a20 20 0 0 1 20-20h111"
+        fill="none" stroke="#cdc5ac" stroke-width="2" stroke-linecap="round" opacity=".43"/>
+
+  <g fill="url(#dots)" stroke="#5b514b" stroke-width="2">
+    <circle cx="83" cy="119" r="11"/>
+    <circle cx="128" cy="119" r="11"/>
+    <circle cx="173" cy="119" r="11"/>
+  </g>
+</svg>

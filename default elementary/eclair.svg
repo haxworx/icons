@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>Eclair</title>
+  <desc>A portable cassette player with a champagne-metal face and twin reels behind blue-green glass.</desc>
+  <defs>
+    <linearGradient id="case" x2=".18" y2="1">
+      <stop stop-color="#4e504f"/>
+      <stop offset=".5" stop-color="#393c3b"/>
+      <stop offset="1" stop-color="#2d3030"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".14" y2="1">
+      <stop stop-color="#ebe8de"/>
+      <stop offset=".25" stop-color="#c7c1b6"/>
+      <stop offset=".68" stop-color="#9c978c"/>
+      <stop offset="1" stop-color="#7a756c"/>
+    </linearGradient>
+    <linearGradient id="bezel" x2="0" y2="1">
+      <stop stop-color="#514e48"/>
+      <stop offset=".4" stop-color="#807c72"/>
+      <stop offset="1" stop-color="#ccc7bb"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="#4f5d5f"/>
+      <stop offset=".48" stop-color="#364042"/>
+      <stop offset="1" stop-color="#2a3032"/>
+    </linearGradient>
+    <linearGradient id="reflection" x2=".3" y2="1">
+      <stop stop-color="#d4e0dd" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#b3c3c1" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="play" cx=".34" cy=".22" r=".8">
+      <stop stop-color="#70807e"/>
+      <stop offset="1" stop-color="#353f40"/>
+    </radialGradient>
+    <g id="reel">
+      <circle r="42" fill="#2d3435" stroke="#2b3032" stroke-width="5"/>
+      <circle r="36" fill="#a3a9a4" stroke="#d1cec4" stroke-width="3"/>
+      <circle r="27" fill="#444f50"/>
+      <path d="M-17 0h34M0-17v34" stroke="#acb5b1" stroke-width="7" stroke-linecap="round"/>
+      <circle r="9" fill="#343c3c" stroke="#ced0ca" stroke-width="3"/>
+    </g>
+  </defs>
+
+  <ellipse cx="256" cy="467" rx="167" ry="16" fill="#292c2e" opacity=".24"/>
+  <!-- Transport keys and the ridged volume wheel sit above the cabinet. -->
+  <rect x="127" y="45" width="107" height="47" rx="13" fill="#363836"/>
+  <rect x="134" y="51" width="93" height="29" rx="8" fill="url(#metal)"/>
+  <path d="M148 56h65" stroke="#ebe8de" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <rect x="312" y="47" width="62" height="38" rx="10" fill="#2e3131"/>
+  <rect x="319" y="53" width="48" height="28" rx="6" fill="#585d5b"/>
+  <path d="M329 56v19m9-19v19m9-19v19m9-19v19" stroke="#3b403f" stroke-width="3"/>
+
+  <rect x="80" y="66" width="352" height="400" rx="53" fill="#2f3131" stroke="#2b2e2f" stroke-width="6"/>
+  <rect x="87" y="70" width="338" height="383" rx="46" fill="url(#case)" stroke="#5c5e5c" stroke-width="3"/>
+  <rect x="104" y="86" width="304" height="349" rx="34" fill="url(#metal)" stroke="#2b2d2d" stroke-width="5"/>
+  <path d="M111 129v-9q0-27 27-27h236q27 0 27 27" fill="none" stroke="#ebe8dd" stroke-width="3" opacity=".8"/>
+
+  <!-- The cassette door carries the window and a pair of enamel stripes. -->
+  <rect x="121" y="111" width="270" height="208" rx="21" fill="#55534d"/>
+  <rect x="125" y="115" width="262" height="199" rx="17" fill="url(#metal)" stroke="#ded8cd" stroke-width="2"/>
+  <rect x="138" y="133" width="236" height="139" rx="28" fill="url(#bezel)"/>
+  <rect x="145" y="140" width="222" height="125" rx="23" fill="url(#glass)" stroke="#2d3030" stroke-width="5"/>
+  <rect x="180" y="191" width="152" height="23" rx="11" fill="#303637" stroke="#788382" stroke-width="2"/>
+  <use xlink:href="#reel" x="196" y="202"/>
+  <use xlink:href="#reel" x="316" y="202"/>
+  <path d="M159 154q4-5 14-5h165q18 0 21 17v11l-207 53v-60q0-11 7-16z" fill="url(#reflection)"/>
+  <path d="M165 153q4-3 12-3h133" fill="none" stroke="#b7c1bb" stroke-width="2" stroke-linecap="round" opacity=".54"/>
+  <path d="M126 284h260v8H126z" fill="#4c5a59"/>
+  <path d="M127 297h258v6H127z" fill="#6f5e59"/>
+
+  <!-- A power lamp balances the recessed playback controls. -->
+  <circle cx="144" cy="374" r="11" fill="#504c47"/>
+  <circle cx="144" cy="374" r="7" fill="#ac978a"/>
+  <circle cx="142" cy="371" r="2.5" fill="#d8cdbd"/>
+  <path d="M334 363h33m-33 11h33m-33 11h33" fill="none" stroke="#5d5953" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="256" cy="372" r="45" fill="url(#bezel)"/>
+  <circle cx="256" cy="372" r="40" fill="#323534"/>
+  <circle cx="256" cy="371" r="33" fill="url(#play)" stroke="#798583" stroke-width="2"/>
+  <path d="M248 353q-4-2-4 3v30q0 5 4 3l25-15q4-3 0-6z" fill="#dfe2db"/>
+</svg>

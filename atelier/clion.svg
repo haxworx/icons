@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>CLion – bench instrument</title>
+  <defs>
+    <linearGradient id="case" x2=".25" y2="1">
+      <stop stop-color="#80695c"/><stop offset=".34" stop-color="#5e4f47"/>
+      <stop offset="1" stop-color="#423834"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".2" y2="1">
+      <stop stop-color="#f6e5cb"/><stop offset=".34" stop-color="#cda585"/>
+      <stop offset=".73" stop-color="#aa8164"/><stop offset="1" stop-color="#886957"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".62" y2="1">
+      <stop stop-color="#817264"/><stop offset=".38" stop-color="#625852"/>
+      <stop offset="1" stop-color="#413736"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5h4" stroke="#cdc0a9" stroke-opacity=".11"/>
+    </pattern>
+  </defs>
+  <ellipse cx="128" cy="224" rx="108" ry="9" fill="#3e3531" opacity=".36"/>
+  <path d="M34 201h38v20H34zm150 0h38v20h-38z" fill="#463b36"/>
+  <path d="M83 49V34q0-8 8-8h74q8 0 8 8v15h-12V38H95v11z" fill="url(#brass)" stroke="#51423a" stroke-width="3"/>
+  <rect x="15" y="46" width="226" height="166" rx="21" fill="url(#case)" stroke="#433834" stroke-width="4"/>
+  <rect x="23" y="54" width="210" height="147" rx="15" fill="url(#brass)" stroke="#dab89b" stroke-width="2"/>
+  <rect x="34" y="66" width="142" height="122" rx="12" fill="#493f3a" stroke="#7e6354" stroke-width="3"/>
+  <rect x="41" y="73" width="128" height="108" rx="8" fill="url(#glass)" stroke="#9b826d" stroke-width="2"/>
+  <rect x="42" y="74" width="126" height="106" rx="7" fill="url(#scan)"/>
+  <path d="M99 99a17 17 0 0 0-29 12v9a17 17 0 0 0 29 12m15-37v41h28M69 156h26"
+        fill="none" stroke="#d6ccb1" stroke-width="7" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M190 75h29m-29 6h29m-29 6h29" stroke="#876957" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="204" cy="121" r="14" fill="#5c4d44" stroke="#876956" stroke-width="2"/>
+  <circle cx="204" cy="119" r="10" fill="url(#brass)"/>
+  <path d="m205 114 4-3" stroke="#6b5549" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="204" cy="158" r="10" fill="#645449" stroke="#836655" stroke-width="2"/>
+  <circle cx="204" cy="156" r="5" fill="#c6af8e"/>
+  <path d="M194 180h20" stroke="#7b6152" stroke-width="2"/>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Equation calculator</title>
+  <defs>
+    <linearGradient id="brass" x2="0%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e2ddd1"/>
+      <stop offset=".45" stop-color="#a0998c"/>
+      <stop offset="1" stop-color="#6f6a62"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="0%" y2="100%">
+      <stop stop-color="#474846"/>
+      <stop offset="1" stop-color="#353736"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0%" y2="100%">
+      <stop stop-color="#2f3436"/>
+      <stop offset="1" stop-color="#445253"/>
+    </linearGradient>
+    <linearGradient id="key" x2="0%" y2="100%">
+      <stop stop-color="#6c6e6c"/>
+      <stop offset="1" stop-color="#464847"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M28 6h72l12 11v91q0 12-12 14H28q-12-2-12-14V17z" fill="#2b2c2d"/>
+  <path d="M30 9h68l9 8H21z" fill="url(#brass)" stroke="#6b6761" stroke-width="2"/>
+  <rect x="18" y="16" width="92" height="102" rx="12" fill="url(#brass)" stroke="#5e5a55" stroke-width="2"/>
+  <rect x="23" y="21" width="82" height="92" rx="8" fill="url(#panel)" stroke="#2b2d2d" stroke-width="2"/>
+  <path d="M31 22h66" stroke="#ece8df" stroke-opacity=".5" stroke-linecap="round"/>
+
+  <rect x="29" y="28" width="70" height="32" rx="6" fill="#292c2e" stroke="#989287" stroke-width="2"/>
+  <rect x="33" y="32" width="62" height="24" rx="3" fill="url(#glass)"/>
+  <path d="M38 39h14m-14 5h10m-10 5h17" stroke="#a3b9b7" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M61 46h10v-9m0 9v6m-10-15v9m17-9h10v8H78v7h10" fill="none" stroke="#c5dad4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="url(#key)" stroke="#2c2e2e" stroke-width="1.5">
+    <rect x="29" y="66" width="15" height="11" rx="3"/>
+    <rect x="47" y="66" width="15" height="11" rx="3"/>
+    <rect x="65" y="66" width="15" height="11" rx="3"/>
+    <rect x="83" y="66" width="16" height="11" rx="3"/>
+    <rect x="29" y="81" width="15" height="11" rx="3"/>
+    <rect x="47" y="81" width="15" height="11" rx="3"/>
+    <rect x="65" y="81" width="15" height="11" rx="3"/>
+    <rect x="29" y="96" width="33" height="11" rx="3"/>
+    <rect x="65" y="96" width="15" height="11" rx="3"/>
+    <rect x="83" y="81" width="16" height="26" rx="3" fill="url(#brass)"/>
+  </g>
+  <path d="M34 71.5h5m13 0h5m13 0h5m13 0h6m-3-3v6M34 86.5h5m13 0h5m13 0h5m-32 15h5"
+        fill="none" stroke="#d8d7d2" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="72.5" cy="101.5" r="1" fill="#d8d7d2"/>
+  <path d="M88 92h6m-6 4h6" stroke="#3b3a38" stroke-width="2" stroke-linecap="round"/>
+</svg>

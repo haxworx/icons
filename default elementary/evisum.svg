@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>Evisum oscilloscope</title>
+  <defs>
+    <linearGradient id="case" x2="1" y2="1">
+      <stop stop-color="#666560"/>
+      <stop offset=".48" stop-color="#3e3e3c"/>
+      <stop offset="1" stop-color="#2d2f30"/>
+    </linearGradient>
+    <linearGradient id="panel" x2=".7" y2="1">
+      <stop stop-color="#e1ddd4"/>
+      <stop offset=".55" stop-color="#aba69b"/>
+      <stop offset="1" stop-color="#78746c"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".4" y2="1">
+      <stop stop-color="#ebe7da"/>
+      <stop offset=".42" stop-color="#8b8579"/>
+      <stop offset="1" stop-color="#484541"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".45" cy=".37" r=".66">
+      <stop stop-color="#546a71"/>
+      <stop offset=".65" stop-color="#37444a"/>
+      <stop offset="1" stop-color="#293034"/>
+    </radialGradient>
+    <clipPath id="screen">
+      <circle cx="128" cy="100" r="46"/>
+    </clipPath>
+    <g id="knob">
+      <circle cy="2" r="12" fill="#393735"/>
+      <circle r="10.5" fill="url(#metal)" stroke="#524e48"/>
+      <path d="M0-7V-2" stroke="#ece9df" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="socket">
+      <circle r="7" fill="url(#metal)" stroke="#5d5851"/>
+      <circle r="3.5" fill="#333435"/>
+    </g>
+  </defs>
+
+  <ellipse cx="128" cy="239" rx="78" ry="7" fill="#282a2c" opacity=".2"/>
+  <path d="M58 223h23v15H58zm117 0h23v15h-23z" fill="#353636"/>
+  <path d="M105 25V16q0-7 7-7h32q7 0 7 7v9h-8v-8h-30v8z" fill="url(#metal)" stroke="#43413d" stroke-width="2"/>
+  <path d="M43 45l12-20q3-5 10-5h126q7 0 10 5l12 20z" fill="url(#panel)" stroke="#5c5954" stroke-width="2"/>
+  <rect x="41" y="37" width="174" height="197" rx="14" fill="url(#case)" stroke="#343533" stroke-width="3"/>
+  <rect x="49" y="45" width="158" height="181" rx="8" fill="url(#panel)" stroke="#353635" stroke-width="2"/>
+  <path d="M55 219V54q0-3 3-3h141" fill="none" stroke="#edeae1" opacity=".55"/>
+
+  <circle cx="128" cy="101" r="55" fill="#524e49" opacity=".35"/>
+  <circle cx="128" cy="100" r="53" fill="url(#metal)" stroke="#54514b" stroke-width="2"/>
+  <circle cx="128" cy="100" r="48" fill="#2f3334"/>
+  <circle cx="128" cy="100" r="46" fill="url(#glass)"/>
+  <g clip-path="url(#screen)">
+    <path d="M68 76h120M68 88h120M68 100h120M68 112h120M68 124h120M92 48v104m12-104v104m12-104v104m12-104v104m12-104v104m12-104v104m12-104v104"
+          fill="none" stroke="#a3b0b2" opacity=".28"/>
+    <path d="M84 104h13c8 0 11-23 21-23s13 39 23 39c8 0 12-16 19-16h13"
+          fill="none" stroke="#9fcab8" stroke-width="7" opacity=".22"/>
+    <path d="M84 104h13c8 0 11-23 21-23s13 39 23 39c8 0 12-16 19-16h13"
+          fill="none" stroke="#c8ded3" stroke-width="2.7" stroke-linecap="round"/>
+    <path d="M88 84q12-24 40-25t39 25q-19-14-39-14T88 84" fill="#d9e0e4" opacity=".12"/>
+  </g>
+  <use xlink:href="#knob" x="68" y="67"/>
+  <use xlink:href="#knob" x="188" y="67"/>
+  <circle cx="188" cy="87" r="3" fill="#6f554f" stroke="#5c514b"/>
+  <circle cx="187.5" cy="86" r="1" fill="#cfbfb1"/>
+
+  <path d="M61 154h134" stroke="#5d5953" opacity=".55"/>
+  <path d="M113 173a15 15 0 0 1 30 0M64 184a15 15 0 0 1 30 0m68 0a15 15 0 0 1 30 0"
+        fill="none" stroke="#5f5a54" stroke-width="2" stroke-dasharray="1 3"/>
+  <use xlink:href="#knob" x="79" y="186" transform="rotate(-32 79 186)"/>
+  <use xlink:href="#knob" x="128" y="176"/>
+  <use xlink:href="#knob" x="177" y="186" transform="rotate(34 177 186)"/>
+  <use xlink:href="#socket" x="114" y="210"/>
+  <use xlink:href="#socket" x="142" y="210"/>
+  <rect x="68" y="206" width="17" height="8" rx="2" fill="#4e4b47"/>
+  <rect x="70" y="207" width="7" height="5" rx="1" fill="#dcd8cf"/>
+  <path d="M169 207h17m-17 5h17" stroke="#69645e" stroke-width="2" stroke-linecap="round"/>
+</svg>

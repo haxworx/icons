@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>PhpStorm – violet instrument panel</title>
+  <defs>
+    <linearGradient id="case" x2=".25" y2="1">
+      <stop stop-color="#455a74"/><stop offset=".34" stop-color="#2a384a"/>
+      <stop offset="1" stop-color="#1b2637"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".2" y2="1">
+      <stop stop-color="#e1e9f1"/><stop offset=".34" stop-color="#a1bde3"/>
+      <stop offset=".73" stop-color="#748eb3"/><stop offset="1" stop-color="#4d5c73"/>
+    </linearGradient>
+    <linearGradient id="violet" x2=".2" y2="1">
+      <stop stop-color="#7391cb"/><stop offset="1" stop-color="#353f59"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="228" rx="96" ry="9" fill="#1a2333" opacity=".38"/>
+  <path d="m54 19 119 1 46 35v125l-29 46H55l-28-26V51z" fill="url(#case)" stroke="#1b2536" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m57 27 112 1 42 31v117l-25 41H59l-24-21V55z" fill="url(#brass)" stroke="#acc5e7" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M58 39h104l37 27v111l-20 29H62l-15-14V56z" fill="#313b52" stroke="#475368" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M58 39h104l37 27v111l-20 29H62l-15-14V56z" fill="url(#violet)" opacity=".72"/>
+  <path d="m162 40-30 53 66-27zm-29 89-36 77h82l19-29z" fill="#b4caf6" opacity=".18"/>
+  <rect x="62" y="65" width="119" height="115" rx="12" fill="#222c3f" stroke="#a3bfe5" stroke-width="3"/>
+  <rect x="68" y="71" width="107" height="103" rx="8" fill="#2c354d" stroke="#6175a3" stroke-width="2"/>
+  <path d="M69 92q42-20 105-10v-3q0-7-8-7H77q-8 0-8 8z" fill="#7997d2" opacity=".2"/>
+  <path d="M88 137V97h14a10 10 0 0 1 0 20H88m69-16q-5-5-12-5c-14 0-18 16-2 20 19 5 15 22 0 22q-8 0-14-6M88 155h24"
+        fill="none" stroke="#cedcf0" stroke-width="7" stroke-linecap="square" stroke-linejoin="round"/>
+  <circle cx="64" cy="51" r="4" fill="url(#brass)" stroke="#30384e" stroke-width="2"/>
+  <circle cx="65" cy="193" r="4" fill="url(#brass)" stroke="#30384e" stroke-width="2"/>
+  <circle cx="176" cy="192" r="4" fill="url(#brass)" stroke="#30384e" stroke-width="2"/>
+  <path d="M106 193h31" stroke="#21283b" stroke-width="3" stroke-dasharray="3 3" stroke-linecap="round"/>
+</svg>

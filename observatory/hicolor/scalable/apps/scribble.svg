@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Scribble</title>
+  <defs>
+    <linearGradient id="case" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#384c5d"/><stop offset="1" stop-color="#212f3d"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#c6ecd8"/><stop offset=".5" stop-color="#7bbba8"/>
+      <stop offset="1" stop-color="#506e6f"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".5" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e0f8e9"/><stop offset="1" stop-color="#a9dfcc"/>
+    </linearGradient>
+    <linearGradient id="pen" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#203546"/><stop offset=".28" stop-color="#519a9d"/>
+      <stop offset=".48" stop-color="#345869"/><stop offset="1" stop-color="#1e3141"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="124" cy="238" rx="91" ry="10" fill="#1b2735" opacity=".22"/>
+  <rect x="27" y="22" width="174" height="214" rx="25" fill="url(#case)" stroke="#1d2b39" stroke-width="5"/>
+  <rect x="33" y="28" width="162" height="202" rx="21" fill="none" stroke="#517c83" stroke-width="2"/>
+  <rect x="41" y="36" width="146" height="186" rx="13" fill="url(#brass)" stroke="#1b2735" stroke-width="3"/>
+  <rect x="50" y="46" width="128" height="164" rx="8" fill="#213546" stroke="#c7edd9" stroke-width="2"/>
+  <path d="M62 57h77l27 27v112H62z" fill="url(#paper)" stroke="#192634" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M139 58v26h26" fill="#73ab9d" stroke="#5b7e7b" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M76 111h74m-74 19h74m-74 19h74m-74 19h43" fill="none" stroke="#679791" stroke-width="3" stroke-linecap="round"/>
+  <path d="M77 169c14-10 23-14 28-8 4 5-2 13 3 13 6 0 12-12 18-12 5 0 4 7 11 5" fill="none" stroke="#315366" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M83 32h62v24H83z" fill="#283747" stroke="#1c2836" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="89" y="16" width="50" height="25" rx="7" fill="url(#brass)" stroke="#333d4a" stroke-width="3"/>
+  <path d="M98 23h32" stroke="#cbefdd" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="53" cy="212" r="4" fill="#597c7a" stroke="#333e4a"/>
+  <circle cx="175" cy="212" r="4" fill="#597c7a" stroke="#333e4a"/>
+
+  <g transform="translate(139 197) rotate(36)">
+    <path d="M-13-112v84L0 0l13-28v-84z" fill="#192634" opacity=".25" transform="translate(6 3)"/>
+    <path d="M-13-29v-99a13 13 0 0 1 26 0v99L0 0z" fill="url(#pen)" stroke="#1c2b39" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-13-29h26L0 0z" fill="url(#brass)" stroke="#1c2b39" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-4-10h8L0 0z" fill="#1e2d3c"/>
+    <path d="M-12-114h24M-12-35h24" stroke="#86ceb6" stroke-width="5"/>
+    <path d="M-6-124v41" fill="none" stroke="#91e0d4" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M8-120v27" fill="none" stroke="#9bd8c0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

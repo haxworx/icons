@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Proton Mail – enamel and brass envelope</title>
+  <defs>
+    <linearGradient id="case" x2=".25" y2="1">
+      <stop stop-color="#5f6160"/><stop offset=".34" stop-color="#3f4242"/>
+      <stop offset="1" stop-color="#2b2d2f"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".2" y2="1">
+      <stop stop-color="#ebe8dd"/><stop offset=".34" stop-color="#bcb6aa"/>
+      <stop offset=".73" stop-color="#918b81"/><stop offset="1" stop-color="#67635d"/>
+    </linearGradient>
+    <linearGradient id="violet" x2=".2" y2="1">
+      <stop stop-color="#918d96"/><stop offset="1" stop-color="#4c4951"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#edeae3"/><stop offset="1" stop-color="#c4c0b7"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="208" rx="107" ry="11" fill="#2a2c2d" opacity=".34"/>
+  <rect x="17" y="62" width="222" height="142" rx="23" fill="url(#case)" stroke="#2b2d2f" stroke-width="4"/>
+  <rect x="22" y="53" width="212" height="141" rx="20" fill="url(#brass)" stroke="#625e58" stroke-width="3"/>
+  <rect x="30" y="61" width="196" height="125" rx="14" fill="url(#violet)" stroke="#cec9bf" stroke-width="2"/>
+  <path d="m36 181 75-64h34l75 64q-3 5-11 5H47q-8 0-11-5z" fill="#6f6c74" stroke="#424046" stroke-width="2"/>
+  <path d="M31 73q2-12 16-12h162q14 0 16 12l-85 71q-12 10-24 0z" fill="url(#paper)" stroke="#67635e" stroke-width="2"/>
+  <path d="m34 71 86 68q8 7 16 0l86-68" fill="none" stroke="#eeebe5" stroke-width="2"/>
+  <circle cx="128" cy="143" r="29" fill="#3b393e" opacity=".45"/>
+  <circle cx="128" cy="140" r="27" fill="url(#brass)" stroke="#5c5853" stroke-width="2"/>
+  <circle cx="128" cy="140" r="21" fill="url(#violet)" stroke="#dbd6cc" stroke-width="1.5"/>
+  <path d="M115 148v-18l13 10 13-10v18" fill="none" stroke="#ece9e1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 180h25m122 0h25" stroke="#b9b4b8" opacity=".55" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="background" x1="18" y1="8" x2="108" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b3e49"/>
+      <stop offset="1" stop-color="#27282d"/>
+    </linearGradient>
+    <linearGradient id="shelf" x1="0" y1="70" x2="0" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#575b65"/>
+      <stop offset="1" stop-color="#373941"/>
+    </linearGradient>
+    <linearGradient id="launcher" x1="0" y1="46" x2="0" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c4d8d7"/>
+      <stop offset="1" stop-color="#7b9a9f"/>
+    </linearGradient>
+    <linearGradient id="preview" x1="79" y1="57" x2="105" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#cecbd8"/>
+      <stop offset="1" stop-color="#9395aa"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="8" width="116" height="116" rx="27" fill="#1f2023" opacity=".60"/>
+  <rect x="6" y="4" width="116" height="116" rx="27" fill="url(#background)" stroke="#6f737d" stroke-width="2"/>
+  <path d="M22 31c0-7 6-13 13-13h58c7 0 13 6 13 13" fill="none" stroke="#8b909b" stroke-width="2" opacity=".38"/>
+  <rect x="16" y="73" width="96" height="36" rx="12" fill="#212327" opacity=".65"/>
+  <rect x="16" y="69" width="96" height="36" rx="12" fill="url(#shelf)" stroke="#7d828d" stroke-width="2"/>
+  <rect x="23" y="58" width="20" height="28" rx="6" fill="#c8b4aa"/>
+  <path d="M29 65h8m-8 5h5" stroke="#5b4d53" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="46" y="44" width="26" height="42" rx="7" fill="url(#launcher)" stroke="#d4e2e1" stroke-width="1.5"/>
+  <path d="m54 63 5-6 5 6m-5-5v13" fill="none" stroke="#3f4d54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="59" cy="94" r="2.8" fill="#d9e8e6"/>
+  <path d="M77 76v21" stroke="#a4a9b3" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+  <rect x="82" y="57" width="23" height="29" rx="5" fill="url(#preview)"/>
+  <path d="M83 64h21" stroke="#666376" stroke-width="2" opacity=".8"/>
+  <rect x="86" y="68" width="15" height="13" rx="2" fill="#454755"/>
+  <path d="m87 79 5-5 3 3 4-4 2 2v5H87z" fill="#c0c7d2"/>
+</svg>

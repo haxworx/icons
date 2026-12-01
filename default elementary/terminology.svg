@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>Terminology</title>
+  <defs>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#f0ede6"/>
+      <stop offset=".52" stop-color="#cbc7bf"/>
+      <stop offset="1" stop-color="#9e988e"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".5" y2="1">
+      <stop stop-color="#485054"/>
+      <stop offset=".48" stop-color="#383f41"/>
+      <stop offset="1" stop-color="#2a2d2f"/>
+    </linearGradient>
+    <linearGradient id="phosphor" x2="0" y2="1">
+      <stop stop-color="#e3ebde"/>
+      <stop offset="1" stop-color="#adc4b8"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 4.5h4" stroke="#b5c2c0" stroke-opacity=".15"/>
+    </pattern>
+    <path id="screen" d="M69 65q59-8 118 0 10 2 12 14 5 36 0 74-2 12-12 14-59 8-118 0-10-2-12-14-5-38 0-74 2-12 12-14Z"/>
+    <path id="prompt" d="m87 96 24 20-24 20m43 0h37"/>
+  </defs>
+
+  <ellipse cx="128" cy="230" rx="107" ry="9" fill="#323231" opacity=".3"/>
+  <path d="m43 43 23-20h124l23 20 20 166q2 18-16 19H39q-18-1-16-19Z"
+        fill="#908b82" stroke="#484542" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M53 39 69 28h118l16 11Z" fill="#e0ddd5"/>
+  <path d="M57 40q71-8 142 0 10 1 12 13l20 151q2 13-12 14H37q-14-1-12-14L45 53q2-12 12-13Z"
+        fill="url(#case)" stroke="#4f4b47" stroke-width="4"/>
+  <path d="M33 201 51 54q1-7 8-8 69-8 138 0" fill="none" stroke="#f0eee8" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M65 55q63-9 126 0 15 2 18 18 7 44 0 85-3 16-18 19-63 9-126 0-15-3-18-19-7-41 0-85 3-16 18-18Z"
+        fill="#514e4b" stroke="#e3e0d8" stroke-width="3"/>
+  <use xlink:href="#screen" fill="url(#glass)"/>
+  <use xlink:href="#screen" fill="url(#scanlines)"/>
+  <path d="M65 91q0-15 12-17 32-4 67-3" fill="none" stroke="#b1bbbc" stroke-opacity=".34" stroke-width="3" stroke-linecap="round"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#prompt" stroke="#9ebab0" stroke-opacity=".25" stroke-width="16"/>
+    <use xlink:href="#prompt" stroke="url(#phosphor)" stroke-width="8"/>
+  </g>
+
+  <path d="M57 198h28m-28 7h28" stroke="#817c73" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="197" cy="201" r="5.5" fill="#76726a" stroke="#ddd8cf" stroke-width="2"/>
+  <circle cx="197" cy="201" r="2.5" fill="#bec8b7"/>
+</svg>

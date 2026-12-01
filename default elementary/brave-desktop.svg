@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Brave Browser – brass compass with lion emblem</title>
+  <defs>
+    <linearGradient id="case" x2=".25" y2="1">
+      <stop stop-color="#5f6160"/><stop offset=".34" stop-color="#3f4242"/>
+      <stop offset="1" stop-color="#2b2d2f"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".2" y2="1">
+      <stop stop-color="#ebe8dd"/><stop offset=".34" stop-color="#bcb6aa"/>
+      <stop offset=".73" stop-color="#918b81"/><stop offset="1" stop-color="#67635d"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".62" y2="1">
+      <stop stop-color="#616d6e"/><stop offset=".38" stop-color="#414a4d"/>
+      <stop offset="1" stop-color="#292d31"/>
+    </linearGradient>
+    <linearGradient id="copper" x2=".25" y2="1">
+      <stop stop-color="#dfd6c7"/><stop offset=".48" stop-color="#a69385"/>
+      <stop offset="1" stop-color="#64534f"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#edeae3"/><stop offset="1" stop-color="#c4c0b7"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="134" r="111" fill="#292b2c" opacity=".48"/>
+  <circle cx="128" cy="124" r="111" fill="url(#case)" stroke="#292b2c" stroke-width="4"/>
+  <circle cx="128" cy="124" r="102" fill="url(#brass)" stroke="#696c6b" stroke-width="2"/>
+  <circle cx="128" cy="124" r="92" fill="url(#glass)" stroke="#5a5650" stroke-width="4"/>
+  <circle cx="128" cy="124" r="83" fill="none" stroke="#bbb7ad" stroke-width="3" pathLength="120" stroke-dasharray="1 4" opacity=".7"/>
+  <path d="m128 39 5 13h-10zm0 170-5-13h10zm85-85-13 5v-10zm-170 0 13-5v10z" fill="#cfcabf"/>
+  <path d="m128 63 25 5 20-3 14 14-5 16 9 15-9 33-17 12-13 20-24 15-24-15-13-20-17-12-9-33 9-15-5-16 14-14 20 3z"
+        fill="url(#copper)" stroke="#312e2e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m128 66 25 6 19-4 11 12m-110 1 11-12 19 3 25-6" fill="none" stroke="#e4ded2" stroke-width="2" opacity=".8"/>
+  <path d="m128 98 19-9 23 15-11 17 2 15-14 17-8 18-11 6-11-6-8-18-14-17 2-15-11-17 23-15z"
+        fill="url(#paper)" stroke="#65554f" stroke-width="2" stroke-linejoin="round"/>
+  <path d="m101 111 16 4-4 6-11-4zm54 0-16 4 4 6 11-4zm-39 20 12-4 12 4-12 10z"
+        fill="#423c3b"/>
+  <path d="M128 137v9m-13 4 13-4 13 4" fill="none" stroke="#423c3b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
