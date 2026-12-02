@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Steam – brass linkage on blue enamel</title>
+  <defs>
+    <linearGradient id="case" x2=".25" y2="1">
+      <stop stop-color="#80695c"/><stop offset=".34" stop-color="#5e4f47"/>
+      <stop offset="1" stop-color="#423834"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".2" y2="1">
+      <stop stop-color="#f6e5cb"/><stop offset=".34" stop-color="#cda585"/>
+      <stop offset=".73" stop-color="#aa8164"/><stop offset="1" stop-color="#886957"/>
+    </linearGradient>
+    <linearGradient id="enamel" x2=".55" y2="1">
+      <stop stop-color="#817167"/><stop offset=".45" stop-color="#615753"/>
+      <stop offset="1" stop-color="#413736"/>
+    </linearGradient>
+    <linearGradient id="link" x2=".2" y2="1">
+      <stop stop-color="#f7e8d2"/><stop offset="1" stop-color="#c08e6d"/>
+    </linearGradient>
+    <clipPath id="face">
+      <circle cx="128" cy="124" r="91"/>
+    </clipPath>
+  </defs>
+  <circle cx="128" cy="134" r="111" fill="#3f3532" opacity=".48"/>
+  <circle cx="128" cy="124" r="111" fill="url(#case)" stroke="#3f3532" stroke-width="4"/>
+  <circle cx="128" cy="124" r="102" fill="url(#brass)" stroke="#887061" stroke-width="2"/>
+  <circle cx="128" cy="124" r="92" fill="url(#enamel)" stroke="#7d6251" stroke-width="4"/>
+  <g clip-path="url(#face)">
+    <path d="M32 127l63 26 37-55 39 39-58 38-14 5-69-29z"
+          fill="url(#link)" stroke="#463b38" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="162" cy="101" r="38" fill="url(#link)" stroke="#463b38" stroke-width="4"/>
+    <circle cx="162" cy="101" r="26" fill="#554a46" stroke="#97735c" stroke-width="2"/>
+    <circle cx="162" cy="101" r="20" fill="url(#enamel)" stroke="#d2ad8f" stroke-width="2"/>
+    <circle cx="98" cy="164" r="23" fill="url(#link)" stroke="#463b38" stroke-width="4"/>
+    <path d="m49 146 45 19" fill="none" stroke="#80624f" stroke-width="12" stroke-linecap="round"/>
+    <path d="m49 144 45 19" fill="none" stroke="#f7e8d2" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

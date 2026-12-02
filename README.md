@@ -1,6 +1,6 @@
 # EFL icon variants
 
-Each set contains the same 18 launcher icons. The directory names correspond to
+Each set contains the same 19 launcher icons. The directory names correspond to
 the labels in Elaro's theme picker.
 
 | Directory | Palette |
@@ -41,7 +41,7 @@ installation scope. Resizing an extra size uses ImageMagick.
 
 ## Artwork
 
-Crazy Lab holds the existing Brave, CLion, PhpStorm, Proton Mail and Terminology
+Crazy Lab holds the Brave, CLion, PhpStorm, Proton Mail, Steam and Terminology
 icons alongside copies of the sibling projects' launcher artwork. The sibling
 sources are listed below. Their notices are in [licenses](licenses/).
 
